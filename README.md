@@ -45,6 +45,10 @@
 
 改了 `app.js`、`style.css` 或資料檔之後，把 `index.html` 裡的 `?v=數字` 加 1，避免訪客拿到舊的快取。
 
+## 測試
+
+使用 Node.js 20 執行 `node --test`，不需安裝依賴。測試涵蓋縣市分類、資料一致性、前端分頁與標記互動（模擬 DOM、地圖和 Firebase 事件），不呼叫正式 Firebase 或 Google 地圖服務。GitHub Actions 會在 PR 和 push 時執行。
+
 ## 開啟 Google 登入
 
 沒設定時網站照常運作，「我的紀錄」會存在使用者自己的瀏覽器裡。要讓使用者用 Google 登入、在手機和電腦之間同步：

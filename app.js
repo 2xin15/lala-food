@@ -9,7 +9,7 @@
   for (const [cid, ps] of Object.entries(window.LALA_FEED_POSTS || {})) POSTS[cid] = [...(POSTS[cid] || []), ...ps];
   const CLOUD = !!(window.FIREBASE_CONFIG && window.FIREBASE_CONFIG.apiKey);
   const ORDER = ['台式小吃・飯', '麵食・水餃', '牛肉麵・牛肉湯', '拉麵', '燒烤・鍋物', '異國料理', '早午餐・漢堡・麵包', '甜點・冰品', '飲料・咖啡・酒', '其他美食', '景點・生活'];
-  const CITY_ORDER = ['台北市', '新北市', '基隆市', '桃園市', '新竹市', '台中市', '嘉義市', '台南市', '高雄市', '屏東縣', '金門縣', '日本', '其他'];
+  const { CITY_ORDER } = window.LalaRegions;
   const SHARE_LINKS = { visited: 'https://maps.app.goo.gl/HtRYE5HMD8fn4ozE6', wish: 'https://maps.app.goo.gl/9F4STeGY5pzf7cwi8' };
   const TW_BOUNDS = [[21.85, 119.9], [25.35, 122.05]];
 
@@ -86,8 +86,7 @@
     const u = e.detail.user;
     Marks.user = u; Marks.ready = true; Marks.cloudLoaded = false;
     if (!u) Marks.data = load('lala-marks', { eaten: {}, saved: {} });
-    renderAuth(); renderBadge();
-    if (state.tab === 'me') renderMe();
+    renderAuth();
     refreshAllMarks();
   });
   window.addEventListener('lala-marks', e => {
@@ -104,8 +103,7 @@
         toast(`已把這台裝置的 ${n} 筆標記同步到你的帳號。`);
       } else Marks.data = cloud;
     } else Marks.data = cloud;
-    renderBadge(); refreshAllMarks();
-    if (state.tab === 'me') renderMe();
+    refreshAllMarks();
   });
   window.addEventListener('lala-cloud-error', () => {
     Marks.ready = true; renderAuth();
@@ -433,7 +431,7 @@
     if (back && !mobile()) back.focus({ preventScroll: false });
   }
   function randomPick() {
-    if (state.tab !== 'map') location.hash = '#map';
+    if (state.tab !== 'map') { location.hash = '#map'; setTab('map'); }
     const pool = filtered().filter(p => p.city !== '日本' && p.cid !== lastRandom);
     if (!pool.length) { toast('目前的篩選沒有店可以推薦，試試放寬條件。'); return; }
     const p = pool[Math.floor(Math.random() * pool.length)];
@@ -531,7 +529,7 @@
   }
 
   // 標記改變時，只更新畫面上相關的按鈕與圖示
-  function refreshMarks(cid) {
+  function refreshMarks(cid, finalize = true) {
     $$(`[data-mark][data-cid="${cid}"]`).forEach(b => {
       const k = b.dataset.mark, on = Marks.has(k, cid);
       b.setAttribute('aria-pressed', on);
@@ -541,10 +539,18 @@
         : `${on ? I.saved : I.save}<span>${on ? '已存地圖' : '存了嗎？'}</span>`;
     });
     $$(`[data-ico][data-cid="${cid}"]`).forEach(i => { i.hidden = !Marks.has(i.dataset.ico, cid); });
+    if (finalize) finishMarksRefresh();
+  }
+  function finishMarksRefresh() {
     renderBadge();
     if (state.tab === 'me') renderMe();
   }
-  function refreshAllMarks() { allPlaces.forEach((_, cid) => { if (document.querySelector(`[data-cid="${cid}"]`)) refreshMarks(cid); }); renderBadge(); }
+  function refreshAllMarks() {
+    allPlaces.forEach((_, cid) => {
+      if (document.querySelector(`[data-cid="${cid}"]`)) refreshMarks(cid, false);
+    });
+    finishMarksRefresh();
+  }
 
   /* ---------- 全部收藏到 Google 地圖 ----------
      Google 沒有開放把地點寫進使用者清單的 API，所以提供兩種一次收藏的方式：
@@ -613,7 +619,8 @@
     const now = Date.now();
     items.forEach((p, i) => { bag[p.cid] = now + i; });
     Marks.persist();
-    items.forEach(p => refreshMarks(p.cid));
+    items.forEach(p => refreshMarks(p.cid, false));
+    finishMarksRefresh();
     $('save-dlg').close();
     toast(`已把 ${items.length} 家標記為已存，可以在「我的紀錄」查看。`);
   }
@@ -653,12 +660,30 @@
   }
 
   /* ---------- 分頁與整體繪製 ---------- */
+  // 篩選改變時，只繪製可見分頁；隱藏分頁記為待更新。
+  const dirtyViews = new Set(['map', 'list']);
+  function renderVisible() {
+    const tab = state.tab;
+    if (!dirtyViews.has(tab)) return;
+    const items = filtered();
+    if (tab === 'map') {
+      renderMap(items);
+      renderSide(items);
+      dirtyViews.delete(tab);
+    } else if (tab === 'list') {
+      renderList(items);
+      dirtyViews.delete(tab);
+    }
+  }
   function renderAll() {
     renderSeg(); renderFilters();
-    const items = filtered();
-    if (map || state.tab === 'map') renderMap(items);
-    renderSide(items);
-    renderList(items);
+    dirtyViews.add('map');
+    dirtyViews.add('list');
+    renderVisible();
+  }
+  function invalidateList() {
+    dirtyViews.add('list');
+    if (state.tab === 'list') renderVisible();
   }
   function setTab(tab) {
     if (!['map', 'list', 'me'].includes(tab)) tab = 'map';
@@ -667,11 +692,12 @@
     $$('#nav a').forEach(a => { if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     placeFilters();
     if (tab === 'map') {
-      if (!map) { fitPending = true; renderMap(filtered()); }
-      else if (fitPending) fitMap(filtered().filter(p => p.city !== '日本'));
+      if (!map) { fitPending = true; dirtyViews.add('map'); }
+      renderVisible();
+      if (map && fitPending) fitMap(filtered().filter(p => p.city !== '日本'));
       setTimeout(() => map && map.invalidateSize(), 0);
-    }
-    if (tab === 'me') renderMe();
+    } else if (tab === 'list') renderVisible();
+    else if (tab === 'me') renderMe();
     document.title = { map: '美食地圖', list: '美食清單', me: '我的紀錄' }[tab] + '・跟拉拉熊一起吃';
   }
   function route() {
@@ -688,7 +714,7 @@
   $('extras').addEventListener('click', e => { if (e.target.closest('[data-post]')) { state.postOnly = !state.postOnly; onFilterChange(); } });
   let qTimer = null;
   $('q').addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); onFilterChange(); }, 150); });
-  $('sort').addEventListener('change', e => { state.sort = e.target.value; store('lala-sort', state.sort); renderList(filtered()); });
+  $('sort').addEventListener('change', e => { state.sort = e.target.value; store('lala-sort', state.sort); invalidateList(); });
 
   document.addEventListener('click', e => {
     const t = e.target;
@@ -727,7 +753,7 @@
     if ((el = t.closest('[data-follow]'))) { toast('已打開 Google 地圖清單。點 <b>「追蹤」</b>，整份清單就會出現在你的「已儲存」裡。'); return; }
     if (t.closest('[data-kml]')) { downloadKml(); return; }
     if (t.closest('[data-mark-all-saved]')) { markAllSaved(); return; }
-    if ((el = t.closest('[data-layout]'))) { state.layout = el.dataset.layout; store('lala-layout', state.layout); renderList(filtered()); return; }
+    if ((el = t.closest('[data-layout]'))) { state.layout = el.dataset.layout; store('lala-layout', state.layout); invalidateList(); return; }
     if ((el = t.closest('[data-metab]'))) { state.meTab = el.dataset.metab; renderMe(); return; }
     if (t.closest('[data-signin]')) { signIn(); return; }
     if (t.closest('[data-signout]')) { window.LalaCloud && window.LalaCloud.signOut(); return; }
@@ -758,13 +784,13 @@
   new ResizeObserver(syncTop).observe($('top')); syncTop();
   matchMedia('(max-width: 760px)').addEventListener('change', () => {
     placeFilters();
-    if (state.sel) { const cid = state.sel; deselect(); select(cid, { fly: false }); }
+    if (state.tab === 'map' && state.sel) { const cid = state.sel; deselect(); select(cid, { fly: false }); }
     setTimeout(() => map && map.invalidateSize(), 50);
   });
   window.addEventListener('hashchange', route);
 
   if (D.updated) $('sub').textContent += `・更新於 ${D.updated}`;
   renderAuth(); renderBadge();
-  renderAll();
+  renderSeg(); renderFilters();
   route();
 })();

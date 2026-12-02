@@ -1,6 +1,8 @@
 // 從 Google 地圖清單抓最新資料，寫入 data.js
 // 用法：node update.mjs
 import { readFileSync, writeFileSync, existsSync, appendFileSync, mkdirSync } from 'node:fs';
+import regions from './regions.js';
+const { cityOf } = regions;
 
 const LISTS = {
   visited: 'sS_9aKBvCYUpElpIW1_DqweYAWsM4A', // 跟拉拉熊一起吃（他說過好吃的 = 已去過）
@@ -38,17 +40,10 @@ const OVERRIDES = {
   '眷村口米干': '台式小吃・飯',
 };
 
-const CITIES = ['臺北市', '新北市', '基隆市', '桃園市', '新竹市', '臺中市', '嘉義市', '臺南市', '高雄市', '屏東縣', '金門縣'];
-
 function categorize(name) {
   for (const [k, c] of Object.entries(OVERRIDES)) if (name.includes(k)) return c;
   for (const [c, re] of RULES) if (re.test(name)) return c;
   return '其他美食';
-}
-function cityOf(addr, lat) {
-  if (/日本|Japan|Kyoto/.test(addr) || lat > 30) return '日本';
-  const c = CITIES.find((c) => addr.includes(c));
-  return c ? c.replace('臺', '台') : '其他';
 }
 function cleanAddr(a) {
   return a.replace(/^\d{3,6}/, '').replace(/(臺|台)(北|中|南)市/, '$1$2市');
@@ -87,7 +82,7 @@ function parseList(entries) {
       name: e[2],
       note: e[3] || '',
       addr: cleanAddr(addr),
-      city: cityOf(addr, lat),
+      city: cityOf(addr),
       cat: categorize(e[2]),
       lat: +lat.toFixed(6),
       lng: +lng.toFixed(6),
@@ -125,7 +120,7 @@ for (const cid of Object.keys(extra.visited_from_wish || {})) {
 for (const e of extra.visited_add || []) {
   if (visitedIds.has(e.cid)) continue;
   visited.push(attachNotes({
-    name: e.name, note: e.note || '', addr: cleanAddr(e.addr), city: cityOf(e.addr, e.lat),
+    name: e.name, note: e.note || '', addr: cleanAddr(e.addr), city: cityOf(e.addr),
     cat: e.cat || categorize(e.name), lat: +e.lat.toFixed(6), lng: +e.lng.toFixed(6), cid: e.cid, added: 0,
   }));
   visitedIds.add(e.cid);
@@ -175,7 +170,7 @@ for (const e of feedExtra.visited_add || []) {
   if (!validAdd(e) || removed.has(e.cid) || visitedIds.has(e.cid)) continue;
   const cat = categorize(e.name);
   visited.push(attachNotes({
-    name: e.name.trim(), note: '', addr: cleanAddr(e.addr), city: cityOf(e.addr, e.lat),
+    name: e.name.trim(), note: '', addr: cleanAddr(e.addr), city: cityOf(e.addr),
     cat: cat === '其他美食' && CATS.includes(e.cat) ? e.cat : cat,
     lat: +e.lat.toFixed(6), lng: +e.lng.toFixed(6), cid: e.cid, added: 0,
   }));
