@@ -211,11 +211,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgNOHmPIMET",
    "date": "2026-11-26",
    "text": "不是门口的，是往里面一点的一家，叫同一家牛排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgQOWpRE3_4",
-   "date": "2026-11-27",
-   "text": "这个真的好好吃，而且老板也很好"
   }
  ],
  "11496230489420672286": [
@@ -334,6 +329,11 @@ window.LALA_FEED_POSTS = {
  ],
  "12160201787538686452": [
   {
+   "url": "https://www.threads.com/@zeke_6973/post/DgTtO-lAbeB",
+   "date": "2026-11-29",
+   "text": "部分采纳"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
    "date": "2026-11-29",
    "text": "1️⃣贵族派鸡排真蛮好吃的\n裹粉很轻薄的一家店\n点好多才325块\n2️⃣这个真的好吃\n古早味，简单的美味\n3️⃣一串心\n宜兰专属，不多说了\n可以买一个尝尝，类似豆皮寿司\n4️⃣5️⃣奕顺轩\n菠萝面包好吃的要死\n很劲道很酥皮，大菠萝有内馅\n这个卷也还可以\n但是没有好吃到翻山过海来吃的程度\n就是可以想象到的味道\n6️⃣这个三星葱猪肉串很好吃啊\n但是不知道是不是那个摊主不会烤\n全都烤的黑黑的\n但是烤焦了也很好吃\n你们找一家看起来比较专业的老板吃\n我觉得三星葱类的应该都好吃\n这个葱香香的没有很重的葱味\n7️⃣心心念念的烤玉米美味的\n对你们可能有一点点咸了\n但是还不错的\n8️⃣这个柠檬味的烧仙草第一次吃\n就是68块钱价格责任内做的最好的了\n还不错对得起价格"
@@ -436,6 +436,11 @@ window.LALA_FEED_POSTS = {
   }
  ],
  "12971087597827476909": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNi1MwAfh-",
+   "date": "2026-11-26",
+   "text": "留友吃"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgNi2X1gXEc",
    "date": "2026-11-26",
@@ -857,6 +862,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgTtFrGAZb5",
    "date": "2026-11-29",
    "text": "采纳"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
+   "date": "2026-11-29",
+   "text": "笑死，我看别人点的模仿的，肉羹的还不错"
   }
  ],
  "16663649875436227512": [
@@ -866,40 +876,11 @@ window.LALA_FEED_POSTS = {
    "text": "在台湾看到大排队直接就无脑跟随了\n排到前面才知道是卖牛扎饼干的\n其实我不是很能接受葱的味道\n但是这个香葱牛扎饼超级好吃…\n饼干特别松软但是又脆脆的\n牛扎的部分还是软软的，有点像压实的棉花糖\n感觉应该是甜点师在里面现做的…\n现在唯一的问题是怎么吃完这两大盒饼干\n（我还以为是单封包装）"
   }
  ],
- "16797305785476848870": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgU2uxVoAwm",
-   "date": "2026-11-29",
-   "text": "哈哈哈那个我们宿舍有代购，之前吃过了就"
-  }
- ],
  "16908299507674726603": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfkNnkEgWDg",
    "date": "2026-11-10",
    "text": "超好吃，每家都是会回访的水准🤣"
-  }
- ],
- "16924871813805623339": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
-   "date": "2026-09-16",
-   "text": "嚴肅記下"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
-   "date": "2026-09-16",
-   "text": "碼住"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
-   "date": "2026-09-18",
-   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
-   "date": "2026-10-01",
-   "text": "已排已吃"
   }
  ],
  "16990795618530835403": [
@@ -1178,6 +1159,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfMbtCUoJ_N",
    "date": "2026-11-01",
    "text": "完全是我想象中美味咖喱的味道！\n不是那种辛香料味很重，浓稠感的咖喱\n我选的鸡肉+猪肉+欧姆蛋+起司的超级豪华版本\n个人推荐一定要加蛋，完全点睛之笔🍛"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgfWRDkIDA7",
+   "date": "2026-12-03",
+   "text": "哈哈哈那边连锁店比较多，大安有一个我非常爱的，curry in Tokyo咖喱饭"
   }
  ],
  "2439518397661521961": [
@@ -1437,11 +1423,6 @@ window.LALA_FEED_POSTS = {
  ],
  "6445711715801714111": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgccbiiIPjD",
-   "date": "2026-12-02",
-   "text": "北車的"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DgccvdiIBfM",
    "date": "2026-12-02",
    "text": "北车的饭团霸"
@@ -1574,6 +1555,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXi-Q0IJhI",
    "date": "2026-11-30",
    "text": "我感觉这家猪脚很好吃哈哈哈\n他肉很大块我还蛮喜欢的\n可能是店里灯光很差\n拍出来不好看"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgXi2zKINVx",
+   "date": "2026-11-30",
+   "text": "我今天饭点去不用排欸，你去的哪家啊\n我感觉我在台湾吃到的这几家都是微甜的风格，可能你就不太喜欢猪脚饭这个品类哈哈哈哈，去试试别的，台湾那么多好吃的"
   }
  ],
  "7555986921261684919": [
@@ -1585,9 +1571,14 @@ window.LALA_FEED_POSTS = {
  ],
  "7658981771169583428": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUQ5mSoKlf",
+   "url": "https://www.threads.com/@zeke_6973/post/DgUOGuloOgL",
    "date": "2026-11-29",
-   "text": "超级排，开门6分钟就到了排30分钟"
+   "text": "对，还挺好吃的，就是要排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUUd4KIF_r",
+   "date": "2026-11-29",
+   "text": "真爱了"
   }
  ],
  "7747765916332952201": [
