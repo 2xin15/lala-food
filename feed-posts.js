@@ -254,13 +254,6 @@ window.LALA_FEED_POSTS = {
    "text": "好远，但是我去看过海豚\n招弟不错"
   }
  ],
- "11601093992669460662": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUm8IOIAW8",
-   "date": "2026-11-29",
-   "text": "吃了！还没发"
-  }
- ],
  "11643719049567786305": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Df4klWwoFud",
@@ -328,11 +321,6 @@ window.LALA_FEED_POSTS = {
   }
  ],
  "12160201787538686452": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgTtO-lAbeB",
-   "date": "2026-11-29",
-   "text": "部分采纳"
-  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
    "date": "2026-11-29",
@@ -527,6 +515,21 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgL9GZpICiS",
    "date": "2026-11-26",
    "text": "我就猜到是这家，收藏好久了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgh6hsnIMef",
+   "date": "2026-12-04",
+   "text": "我感觉今晚吃柑橘的人全在留言区"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DghwZaooA2_",
+   "date": "2026-12-04",
+   "text": "第一次尝试这种水果风味的拉面\n有一股淡淡隐隐约约的柑橘清香在汤底里\n没有很抢味，融合的很好，整体也没那么咸\n超好笑的是套餐里配的哈根达斯冰淇淋\n我还以为是一个球，或者小小杯装的\n结果是巧克力脆皮的一根🤣"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DghzoHMoNQH",
+   "date": "2026-12-04",
+   "text": "我也觉得，就是要等一会位置，不过好像台北的都要等"
   }
  ],
  "13565338943483935584": [
@@ -859,11 +862,6 @@ window.LALA_FEED_POSTS = {
  ],
  "16576836939083144918": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgTtFrGAZb5",
-   "date": "2026-11-29",
-   "text": "采纳"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
    "date": "2026-11-29",
    "text": "笑死，我看别人点的模仿的，肉羹的还不错"
@@ -1068,6 +1066,13 @@ window.LALA_FEED_POSTS = {
    "text": "我发现台湾的每一家炸鸡店都很好吃…"
   }
  ],
+ "18244048401602128765": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgdGyM8kgZh",
+   "date": "2026-12-02",
+   "text": "欸怎么回事，看错了\n我都是单点的呀，原味辣味炸鸡各一，一对鸡翅，小薯条，一个薯泥"
+  }
+ ],
  "1890294622770023312": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Ded42ZHINwS",
@@ -1176,6 +1181,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXYPHLIBoU",
    "date": "2026-11-30",
    "text": "吃过"
+  }
+ ],
+ "2555508192712092212": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgh1-GioGFM",
+   "date": "2026-12-04",
+   "text": "这个也好早之前就在名单里"
   }
  ],
  "2682445993183041289": [
@@ -1557,9 +1569,9 @@ window.LALA_FEED_POSTS = {
    "text": "我感觉这家猪脚很好吃哈哈哈\n他肉很大块我还蛮喜欢的\n可能是店里灯光很差\n拍出来不好看"
   },
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgXi2zKINVx",
+   "url": "https://www.threads.com/@zeke_6973/post/DgXkUPpoH8r",
    "date": "2026-11-30",
-   "text": "我今天饭点去不用排欸，你去的哪家啊\n我感觉我在台湾吃到的这几家都是微甜的风格，可能你就不太喜欢猪脚饭这个品类哈哈哈哈，去试试别的，台湾那么多好吃的"
+   "text": "笑死，我都没看见小编来了，我真的只是刚好去吃了"
   }
  ],
  "7555986921261684919": [
