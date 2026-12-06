@@ -530,6 +530,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DghzoHMoNQH",
    "date": "2026-12-04",
    "text": "我也觉得，就是要等一会位置，不过好像台北的都要等"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgkqGlWoBHV",
+   "date": "2026-12-05",
+   "text": "可以试试柑橘"
   }
  ],
  "13565338943483935584": [
@@ -860,6 +865,13 @@ window.LALA_FEED_POSTS = {
    "text": "打卡四家世新大学景美夜市好店\n1️⃣阿华热炒+十字路口鸡腿\n鸡腿依旧好吃到舍不得吞下去，阿华热炒是好吃的湿炒，但是店里太热太热了真的吃不到什么味道了都！可以外带一下\n2️⃣杨记水饺\n饺子比较小，可以点高丽菜/韭菜的馅，选择5/10/15个拼口味。皮非常软韧的啊，馅料也很嫩很鲜甜，一吃就是纯手工的，酱油是甜甜的酱油，调料自己加的我不爱\n3️⃣小六越南\n吃完发现我是真的不爱越南口味，这家店很正宗呀，那个凉拌菜酸酸甜甜的很开胃。因为我不太喜欢越南菜不评价了"
   }
  ],
+ "16489398118686264930": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgh17DioEq8",
+   "date": "2026-12-04",
+   "text": "笔记笔记，我这两天特别想吃这个，要预定吗"
+  }
+ ],
  "16576836939083144918": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
@@ -1064,13 +1076,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DdYDZ8LIId9",
    "date": "2026-09-17",
    "text": "我发现台湾的每一家炸鸡店都很好吃…"
-  }
- ],
- "18244048401602128765": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgdGyM8kgZh",
-   "date": "2026-12-02",
-   "text": "欸怎么回事，看错了\n我都是单点的呀，原味辣味炸鸡各一，一对鸡翅，小薯条，一个薯泥"
   }
  ],
  "1890294622770023312": [
@@ -1562,11 +1567,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfCRmh8AShr",
    "date": "2026-10-28",
    "text": "超好笑，我是不是又吃错店了\n这貌似不是三重的五灯奖，吃成连锁五灯奖了\n上次吃金峰卤肉饭吃成西门金峰卤肉饭\n（叠甲：没有说这些店不好吃的意思）"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgXi-Q0IJhI",
-   "date": "2026-11-30",
-   "text": "我感觉这家猪脚很好吃哈哈哈\n他肉很大块我还蛮喜欢的\n可能是店里灯光很差\n拍出来不好看"
   },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgXkUPpoH8r",
