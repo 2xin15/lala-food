@@ -541,6 +541,11 @@ window.LALA_FEED_POSTS = {
    "text": "我就猜到是这家，收藏好久了"
   },
   {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgh6hsnIMef",
+   "date": "2026-12-04",
+   "text": "我感觉今晚吃柑橘的人全在留言区"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/DghwZaooA2_",
    "date": "2026-12-04",
    "text": "第一次尝试这种水果风味的拉面\n有一股淡淡隐隐约约的柑橘清香在汤底里\n没有很抢味，融合的很好，整体也没那么咸\n超好笑的是套餐里配的哈根达斯冰淇淋\n我还以为是一个球，或者小小杯装的\n结果是巧克力脆皮的一根🤣"
@@ -580,6 +585,18 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Df1Fbm7oLas",
    "date": "2026-11-17",
    "text": "留己吃"
+  }
+ ],
+ "14431212973797834017": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgluvulIE8K",
+   "date": "2026-12-06",
+   "text": "感谢，笔记了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4",
+   "date": "2026-12-06",
+   "text": "鹅妈妈今天不是没开门吗"
   }
  ],
  "14481916700629460946": [
@@ -802,6 +819,13 @@ window.LALA_FEED_POSTS = {
    "text": "超好吃，每家都是会回访的水准🤣"
   }
  ],
+ "15607059608328736375": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgfXoXjIJ-E",
+   "date": "2026-12-03",
+   "text": "轻轻松松"
+  }
+ ],
  "15718881600920456155": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfPH0aSAUIZ",
@@ -904,6 +928,11 @@ window.LALA_FEED_POSTS = {
   }
  ],
  "16576836939083144918": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgTtFrGAZb5",
+   "date": "2026-11-29",
+   "text": "采纳"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
    "date": "2026-11-29",
@@ -1262,6 +1291,28 @@ window.LALA_FEED_POSTS = {
    "text": "一兰拉面台北店一直都好多人啊，今天来吃看看味道有没有比较特别～"
   }
  ],
+ "330895849987778335": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
+   "date": "2026-12-07",
+   "text": "陳明統爌肉飯\n昌平炸雞王 昌平路總店"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpkFBfIEl2",
+   "date": "2026-12-07",
+   "text": "这个真的好吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpkaEBoMXi",
+   "date": "2026-12-07",
+   "text": "昌平"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgplHHIIIz6",
+   "date": "2026-12-07",
+   "text": "炸鸡是昌平炸鸡王"
+  }
+ ],
  "3420131550126576899": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Deg2523AQhO",
@@ -1391,6 +1442,13 @@ window.LALA_FEED_POSTS = {
    "text": "burntburger"
   }
  ],
+ "4408968093190278271": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgnL6B8IIdt",
+   "date": "2026-12-06",
+   "text": "真的超级辣，笑死"
+  }
+ ],
  "4747954634749156613": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DeW5eRNgXX1",
@@ -1465,11 +1523,6 @@ window.LALA_FEED_POSTS = {
   }
  ],
  "6431499889792790400": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgaM8e5D1J7",
-   "date": "2026-12-01",
-   "text": "不知道，我也是看别人推荐想去试试"
-  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgaONMZjyil",
    "date": "2026-12-01",
@@ -1650,6 +1703,23 @@ window.LALA_FEED_POSTS = {
    "text": "Patty Addy Burger\n我喜欢这家\n（但是听说品控有点不稳定）\n但是我觉得很好吃\n是那种扁扁的汉堡\n你可以搜看看googlemap\n那边附近有很多家汉堡"
   }
  ],
+ "7826571952372851637": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
+   "date": "2026-12-07",
+   "text": "陳明統爌肉飯\n昌平炸雞王 昌平路總店"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpjjeRIPjf",
+   "date": "2026-12-07",
+   "text": "陳明統爌肉飯"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpjrgkIFN8",
+   "date": "2026-12-07",
+   "text": "陳明統爌肉飯，这家"
+  }
+ ],
  "7856184268919988168": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DdWdg5jAVB9",
@@ -1725,6 +1795,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgU_Z6hoCq2",
    "date": "2026-11-29",
    "text": "我感觉池音麒麟都做的还不错"
+  }
+ ],
+ "8397912844460421821": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgluzIZoLns",
+   "date": "2026-12-06",
+   "text": "感谢，笔记了！"
   }
  ],
  "8695316315518563940": [
