@@ -569,6 +569,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgkqGlWoBHV",
    "date": "2026-12-05",
    "text": "可以试试柑橘"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgu1eP2EzVv",
+   "date": "2026-12-09",
+   "text": "我前两天去吃柑橘，300块套餐居然还送一根哈根达斯！"
   }
  ],
  "13565338943483935584": [
@@ -584,11 +589,6 @@ window.LALA_FEED_POSTS = {
   }
  ],
  "13653319413102283604": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dgu13FXkwEb",
-   "date": "2026-12-09",
-   "text": "我也是哈哈哈"
-  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgunUlSkQSV",
    "date": "2026-12-09",
@@ -818,6 +818,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgnMCSJoNWK",
    "date": "2026-12-06",
    "text": "后两间就是夜市食物，臭豆腐还不错，比较特别，鸡排我觉得就普普，吃其他的也可以"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgsgYcXkylN",
+   "date": "2026-12-08",
+   "text": "1️⃣古猗園灌湯包\n皮蛋面超級好吃，必點。\n豬肉原味的湯包好吃，必點。\n我吃了另外一家湯包覺得這家好吃多了（個人口味），價格也便宜一點點。\n2️⃣天津苟不理湯包\n點湯包+豆漿隨便一個就行\n其他的品類和其他早餐店大差不差\n3️⃣陳明統爌肉飯\n好吃好吃不解釋，可以兩個人吃一份多加一塊肉的嘗嘗。是那種肉汁很多但是不粘嘴不咸的口味！\n4️⃣昌平炸雞王 昌平路總店\n比胖老爹還好吃，有機會可以吃看看\n5️⃣好小子擔仔麵\n豬肝好吃，其他的熱炒好像也不錯，可以試試\n6️⃣阿斗伯冷凍芋\n好喝的不行，真的要去一下\n7️⃣黃記鵝肉\n好吃的不行，和上一家一起去\n8️⃣手工臭豆腐\n這個在一中街，旁邊還有一個豐仁冰。但是我個人感覺一中街沒有很多很多好吃的，如果恰好去了，可以這兩家一起吃。"
   },
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dg2j6DsoE3i",
@@ -1522,18 +1527,6 @@ window.LALA_FEED_POSTS = {
    "text": "笑死，这家也在收藏"
   }
  ],
- "4052656743769332548": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dg44sj2IFuF",
-   "date": "2026-12-13",
-   "text": "超好吃，我好喜欢这种"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dg44wWnIJwh",
-   "date": "2026-12-13",
-   "text": "真的假的，我感觉草莓牛奶做得很好喝，而且鸡蛋糕也好好吃啊"
-  }
- ],
  "4112294319200574818": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfXjCSrE-JV",
@@ -1597,13 +1590,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfCF5-_IECw",
    "date": "2026-10-28",
    "text": "burntburger"
-  }
- ],
- "4475263463751799121": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dg436C-oI3r",
-   "date": "2026-12-13",
-   "text": "熊比登推介新增1家"
   }
  ],
  "4747954634749156613": [
@@ -1813,6 +1799,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
    "date": "2026-11-30",
    "text": "牛肉面我最喜欢竣师傅的，十一香也不错，但是可能对你有点远。如果想一站式，就去吃鼎泰丰，台湾本地的鼎泰丰真的不一样，而且他们出品标准化程度很高，可以试试排骨蛋炒饭、小笼包（还有芋泥小笼包）。推荐市政府的A13店，排队比较快。\n\n卤肉饭，台湾本地人都要吵三天三夜，每家店风格都不太一样。我推荐三家吧，1基隆天一香2台北富霸王3台南胡须忠，这三家我最喜欢了，3是牛肉卤肉饭很特别。\n\n刨冰，台湾都比较是那种老式的冰，台南的水果冰和九份的芋圆我最喜欢还有汤圆冰。推荣兴水果店的冰（台南）和通化夜市九份芋圆（一定要点刀削冰）还有御品元冰火湯圓也特别好吃！\n\n消夜就去夜市看看吧！现在还来得及，大肠包小肠、地瓜球、盐酥鸡、花生卷冰淇淋…..这些老生常谈就不多说了，看哪家排队跟着上去就对了。\n\n另外，那些夹娃娃机店都很坑，基本都非常难夹！如果你特别想玩的话，推荐去夹娃娃城看看，台北车站附近有一个还不错（但是也要靠技术，或者砸钱）～"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dg7qbQ5oNHy",
+   "date": "2026-12-14",
+   "text": "对，我去的a13店"
   }
  ],
  "7390618790061298717": [
@@ -1989,6 +1980,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgU_Z6hoCq2",
    "date": "2026-11-29",
    "text": "我感觉池音麒麟都做的还不错"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dg7moXGIArJ",
+   "date": "2026-12-14",
+   "text": "池音真的好吃"
   }
  ],
  "8695316315518563940": [
