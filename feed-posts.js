@@ -221,6 +221,18 @@ window.LALA_FEED_POSTS = {
    "text": "可以可以，笔记"
   }
  ],
+ "11366981156611272927": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhA0SVRIFM5",
+   "date": "2026-12-16",
+   "text": "庄頭豆花担"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhAxTBpoIXD",
+   "date": "2026-12-16",
+   "text": "庄頭豆花担"
+  }
+ ],
  "1144883667007461288": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DejkOcMAZmF",
@@ -260,6 +272,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgLENcogd68",
    "date": "2026-11-25",
    "text": "好远，但是我去看过海豚\n招弟不错"
+  }
+ ],
+ "11601093992669460662": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhBAxcOoIO5",
+   "date": "2026-12-16",
+   "text": "奕順軒鳳凰酥，很美味"
   }
  ],
  "11643719049567786305": [
@@ -436,6 +455,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgSY79sk49f",
    "date": "2026-11-28",
    "text": "乌弄菊花茶加椰果一分糖微冰\n我的白月光\n后天一到12月就要下架了\n想喝还没喝的抓紧时间"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhAw4hboJoY",
+   "date": "2026-12-16",
+   "text": "1️⃣这间超多人推，我就来吃看看，店里很宽敞，冷气足。番茄味真蛮好吃的，肉很多，就是碗太小了，面少少的，容易溅出来，有点小贵！\n2️⃣牛肉面附近的豆花，可以选黑白豆花和1-5种小料，冰的有加蜂蜜冰沙，才55块！\n3️⃣这家蘿蔔絲餅和蔥油餅都好好吃，辣椒酱是辛辣+微甜的，饼皮很很很有咬劲，价格也很舒适的呀…\n4️⃣想着吃着玩的铜锣烧，没想到超好吃，草莓抹茶，很适配微微苦抹茶和奶香+酸酸甜甜的草莓，铜锣烧本人软软的像枕头一样\n5️⃣终于找到乌弄一样好喝的菊花茶了！！！建议点无糖不要小料，菊花香气非常之清爽\n6️⃣北科大附近的凶巴巴小猫\n7️⃣永春附近的加热卤味麻辣烫，芋头肉丸超级好吃，其他的丸子也好好吃…自己加了花椒辣椒油和香油，香香辣辣的吃完好热，感觉完全是水煮菜呀很饮控"
   }
  ],
  "12971087597827476909": [
@@ -966,6 +990,13 @@ window.LALA_FEED_POSTS = {
    "text": "那边我去过三次\n暖男炸鸡不错吃"
   }
  ],
+ "16101235942716290545": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhAxWTcIAk1",
+   "date": "2026-12-16",
+   "text": "刚好吃了"
+  }
+ ],
  "16120519526898833584": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgluzIZoLns",
@@ -1010,11 +1041,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dd_WEeWAQHm",
    "date": "2026-10-02",
    "text": "十一香！"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgH-zLCILLU",
-   "date": "2026-11-24",
-   "text": "不如我的爱店：竣师傅、十一香"
   },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgNhqUHAbdi",
@@ -1239,11 +1265,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgLxeCoAbEf",
    "date": "2026-11-26",
    "text": "漂亮 北投早餐你問我 我跟你講 你比問一百個北投人都準 北投早餐來 我先給你來齁 北投早餐 中式先給你來一套 阿輝伯蘿蔔絲餅 A先給你來一套 早上六點就開始排隊了 這個狗幹好吃 記得加蛋加辣先來一份 然後這個你 如果你早上買了這個會餓的話 再去旁邊市場高記 自己路線找一下啦 北投高記茶莊 路線自己找一下 然後這個 你以為結束了 還沒有 還有這招 傳統豆花堂 中式的 這家也穩到不行 這個你再不喜歡 沒關係 再往豆花堂上面走 早安勇士 不用多說包C的 炸雞沙拉直接點起來 再不行 再往上走 都是同一條路 哈柔早餐 卡拉雞腿堡加蛋加辣 過癮 嘎嘣脆 還要是不是 還要是不是 還要去甲S啦 羚羊那麼多tmd 先吃一吃再來講"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dg94L7_oKhE",
-   "date": "2026-12-15",
-   "text": "准备期末考中，所以随便吃一点…\n第一次吃到蘿蔔絲餡的车轮饼，淡淡的胡椒味\n老家馅饼的牛肉口味爆幹好吃，很多汤汁"
   }
  ],
  "17637500245999112361": [
@@ -1463,6 +1484,18 @@ window.LALA_FEED_POSTS = {
    "text": "我觉得还不错，可以来试试，这个薯条挺特别的（胖老爹更好吃）"
   }
  ],
+ "2923467209427404550": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
+   "date": "2026-12-07",
+   "text": "https://www.threads.com/share/BAU8dAojuR\n这些先喝，去西门吃师园吧"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhBGquBEp59",
+   "date": "2026-12-16",
+   "text": "那边我只喜欢师园盐酥鸡"
+  }
+ ],
  "3139272573148765455": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DeJly9rgeER",
@@ -1595,6 +1628,18 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg44wWnIJwh",
    "date": "2026-12-13",
    "text": "真的假的，我感觉草莓牛奶做得很好喝，而且鸡蛋糕也好好吃啊"
+  }
+ ],
+ "4067760288382155312": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhA3LRtoNC3",
+   "date": "2026-12-16",
+   "text": "老翔记"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhAKjCtIOpT",
+   "date": "2026-12-16",
+   "text": "目前最满意的答案，我想吃这个呀"
   }
  ],
  "4112294319200574818": [
