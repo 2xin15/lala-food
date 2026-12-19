@@ -19,6 +19,8 @@
   "15718881600920456155": "天使雞排-樂華店",
   "7826571952372851637": "陳明統爌肉飯",
   "9042420724587109494": "60+ Tea Shop 師大店",
+  "3707319209116102881": "三重牛乳大王",
+  "1020636055160489226": "大苑子台北南昌店",
   "13011378971171933859": "好小子擔仔麵",
   "11202105771563939112": "御品元冰火湯圓",
   "3726860299063438492": "查記麵館",
@@ -29,7 +31,6 @@
   "4167633776798905020": "Curry Lab. Tokyo 大安店",
   "2682445993183041289": "Popeyes Chicken 台北許昌店",
   "6635082117113889489": "SIMPLE KAFFA興波咖啡 新光三越Diamond Towers",
-  "3707319209116102881": "三重牛乳大王",
   "8250989896008253373": "協力旺雞排向上市場店(中美街上) 「點餐鍵線上預約自取」",
   "6446975018571545130": "天一香肉焿順",
   "7461393670493520752": "春山茶水舖",
@@ -97,16 +98,6 @@
    "source": "https://www.threads.com/@conan.__.0115/post/DgNhfv-kgTX"
   },
   {
-   "name": "大苑子-台北錦西店",
-   "note": "",
-   "addr": "臺北市中山區集英里錦西街5號",
-   "lat": 25.060417,
-   "lng": 121.52196,
-   "cid": "4052656743769332548",
-   "cat": "飲料・咖啡・酒",
-   "source": "https://www.threads.com/@chi_77__/post/Dg5fGpNk_q_"
-  },
-  {
    "name": "春水堂 國美店",
    "note": "",
    "addr": "臺中市西區安龍里五權西路一段2號",
@@ -127,16 +118,6 @@
    "source": "https://www.threads.com/@haber.8299/post/DgM7hNVmDkX"
   },
   {
-   "name": "景美大橋頭魯肉飯",
-   "note": "",
-   "addr": "臺北市文山區景行里景後街135號",
-   "lat": 24.990477,
-   "lng": 121.542369,
-   "cid": "12673933957849692846",
-   "cat": "台式小吃・飯",
-   "source": "https://www.threads.com/@2000_wiki/post/DgSY4gXmBpK"
-  },
-  {
    "name": "楊家手工水餃",
    "note": "",
    "addr": "臺北市文山區景行里景後街176號",
@@ -145,6 +126,16 @@
    "cid": "17328940969545409368",
    "cat": "麵食・水餃",
    "source": "https://www.threads.com/@duduisd.d/post/DgPT1Z6knKv"
+  },
+  {
+   "name": "景美大橋頭魯肉飯",
+   "note": "",
+   "addr": "臺北市文山區景行里景後街135號",
+   "lat": 24.990477,
+   "lng": 121.542369,
+   "cid": "12673933957849692846",
+   "cat": "台式小吃・飯",
+   "source": "https://www.threads.com/@2000_wiki/post/DgSY4gXmBpK"
   },
   {
    "name": "鬍鬚忠牛肉湯",
@@ -175,6 +166,16 @@
    "cid": "368495835923584201",
    "cat": "台式小吃・飯",
    "source": "https://www.threads.com/@bettynaaa89/post/DgKZZAfmtPb"
+  },
+  {
+   "name": "小王煮瓜",
+   "note": "",
+   "addr": "臺北市萬華區華西街17之4號攤位153號",
+   "lat": 25.039219,
+   "lng": 121.498604,
+   "cid": "17975734638609170553",
+   "cat": "台式小吃・飯",
+   "source": "https://www.threads.com/@088notfound/post/DhFs-iZmACP"
   },
   {
    "name": "招弟大飯店",
@@ -215,6 +216,16 @@
    "cid": "12464670497103083341",
    "cat": "台式小吃・飯",
    "source": "https://www.threads.com/@_chu_nay_/post/DfxSj4KkxwB"
+  },
+  {
+   "name": "景美同一家牛排",
+   "note": "",
+   "addr": "臺北市文山區景美街",
+   "lat": 24.992415,
+   "lng": 121.541594,
+   "cid": "1144883667007461288",
+   "cat": "其他美食",
+   "source": "https://www.threads.com/@caras4123/post/DhDRsuuI7rE"
   },
   {
    "name": "樂食蜀川味麵館",
@@ -267,16 +278,6 @@
    "source": "https://www.threads.com/@finale.0518/post/DgSpQKRH9pT"
   },
   {
-   "name": "鼎泰豐 A13店",
-   "note": "",
-   "addr": "臺北市信義區西村里松仁路58號1F",
-   "lat": 25.036874,
-   "lng": 121.56795,
-   "cid": "7294456140752511044",
-   "cat": "台式小吃・飯",
-   "source": "https://www.threads.com/@bbiieyyx/post/DfmQOxPFPw8"
-  },
-  {
    "name": "REALHOMIEBREAKFAST （景興店）",
    "note": "",
    "addr": "臺北市文山區景東里景興路111號",
@@ -295,16 +296,6 @@
    "cid": "4212111225969059386",
    "cat": "異國料理",
    "source": "https://www.threads.com/@zeke_6973/post/DfkMYK-j536"
-  },
-  {
-   "name": "小王煮瓜",
-   "note": "",
-   "addr": "臺北市萬華區華西街17之4號攤位153號",
-   "lat": 25.039219,
-   "lng": 121.498604,
-   "cid": "17975734638609170553",
-   "cat": "台式小吃・飯",
-   "source": "https://www.threads.com/@088notfound/post/DhFs-iZmACP"
   },
   {
    "name": "師園鹽酥雞 （西門店）",
@@ -387,6 +378,16 @@
    "source": "https://www.threads.com/@lilac.rhythm/post/DgMchRvmhw_"
   },
   {
+   "name": "鼎泰豐 A13店",
+   "note": "",
+   "addr": "臺北市信義區西村里松仁路58號1F",
+   "lat": 25.036874,
+   "lng": 121.56795,
+   "cid": "7294456140752511044",
+   "cat": "台式小吃・飯",
+   "source": "https://www.threads.com/@bbiieyyx/post/DfmQOxPFPw8"
+  },
+  {
    "name": "北投炸蛋蔥油餅",
    "note": "",
    "addr": "臺北市北投區長安里光明路218號",
@@ -423,18 +424,8 @@
    "lat": 25.044543,
    "lng": 121.515903,
    "cid": "15219605942573086718",
-   "cat": "其他美食",
+   "cat": "飲料・咖啡・酒",
    "source": "https://www.threads.com/@the.real.birdman32/post/DgIDJ6oo46r"
-  },
-  {
-   "name": "景美同一家牛排",
-   "note": "",
-   "addr": "臺北市文山區景美街",
-   "lat": 24.992415,
-   "lng": 121.541594,
-   "cid": "1144883667007461288",
-   "cat": "其他美食",
-   "source": "https://www.threads.com/@zeke_6973/post/DejkOcMAZmF"
   },
   {
    "name": "景美豆花",
@@ -585,16 +576,6 @@
    "cid": "9717475295062414324",
    "cat": "飲料・咖啡・酒",
    "source": "https://www.threads.com/@shih6336/post/Dd-J1dZk6Va"
-  },
-  {
-   "name": "白家通化十全排骨 信義店",
-   "note": "",
-   "addr": "臺北市信義區敦厚里永吉路30巷112號",
-   "lat": 25.043252,
-   "lng": 121.568597,
-   "cid": "17547649838957110203",
-   "cat": "其他美食",
-   "source": "https://www.threads.com/@ttj0492/post/De_xSJjkjoS"
   },
   {
    "name": "米栗豆鍋燒麵",
