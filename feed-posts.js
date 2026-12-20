@@ -172,6 +172,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg5fMAkIOYO",
    "date": "2026-12-13",
    "text": "御品元、大苑子鸡蛋糕、炸弹葱油饼"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhLhx39EiCV",
+   "date": "2026-12-20",
+   "text": "吃过了哈哈哈"
   }
  ],
  "11222846829073344401": [
@@ -467,6 +472,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfhJ26_IJz_",
    "date": "2026-11-09",
    "text": "旗津附近一家还蛮不错吃的锅烧意面\n点了一个咖喱牛奶的，汤底很浓郁\n意面是那种微微炸过的口感，我第一次吃到！\n美中不足就是饭点可能需要等候…"
+  }
+ ],
+ "12913962327631982128": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjUKQkXZh",
+   "date": "2026-12-18",
+   "text": "好早关门呀这间，我刚刚下课哈哈哈"
   }
  ],
  "12923090827669382434": [
@@ -1163,6 +1175,38 @@ window.LALA_FEED_POSTS = {
    "text": "超好吃，每家都是会回访的水准🤣"
   }
  ],
+ "16924871813805623339": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
+   "date": "2026-09-16",
+   "text": "嚴肅記下"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
+   "date": "2026-09-16",
+   "text": "碼住"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
+   "date": "2026-09-18",
+   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
+   "date": "2026-10-01",
+   "text": "已排已吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
+   "date": "2026-11-26",
+   "text": "这个不行，本来就超排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
+   "date": "2026-12-18",
+   "text": "不错，花枝丸也蛮好吃的，但是太排了"
+  }
+ ],
  "16990795618530835403": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfyjijbIIgo",
@@ -1513,6 +1557,13 @@ window.LALA_FEED_POSTS = {
    "text": "我觉得还不错，可以来试试，这个薯条挺特别的（胖老爹更好吃）"
   }
  ],
+ "2822268166987950583": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpkJP_oI4f",
+   "date": "2026-12-07",
+   "text": "喝了"
+  }
+ ],
  "2923467209427404550": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
@@ -1579,11 +1630,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhDvJvpkgSM",
    "date": "2026-12-17",
    "text": "我目前觉得最好吃的1️⃣台北天使鸡排2️⃣台中昌平炸鸡王无骨腿排3️⃣派克鸡排4️⃣士林夜市炭烤鸡排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjvuNEdH8",
-   "date": "2026-12-18",
-   "text": "我只吃过那间，笑死"
   }
  ],
  "3420131550126576899": [
@@ -2156,6 +2202,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg7moXGIArJ",
    "date": "2026-12-14",
    "text": "池音真的好吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhK8APVkX9k",
+   "date": "2026-12-20",
+   "text": "之前吃过，我一直觉得他家最好吃哈哈哈"
   }
  ],
  "8695316315518563940": [
