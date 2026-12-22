@@ -98,6 +98,23 @@ window.LALA_FEED_POSTS = {
    "text": "高雄六合夜市🈶"
   }
  ],
+ "10636327050471126616": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhA0QoGoISm",
+   "date": "2026-12-16",
+   "text": "青山"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhDNcxgoFgi",
+   "date": "2026-12-17",
+   "text": "苹果玉露青，我觉得一般般。推一个青山的春青菊花无糖"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs",
+   "date": "2026-12-21",
+   "text": "更新：\n青山 — 菊花/春青菊花/菊花冬露\n乌弄 — 蔗是冬露\n天仁 — 醇蜜四季乌龙\n（均为最低甜度，不加配料）\n大苑子 — 莓好时光（半糖）\n小七/全家 — 每朝健康红茶、午后红茶、韩国玉米须茶、茅根涼茶\n以及没有具体店家的苹果牛奶、木瓜牛奶"
+  }
+ ],
  "10718240524628687205": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfkNnkEgWDg",
@@ -130,6 +147,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgL11YjgUZ9",
    "date": "2026-11-26",
    "text": "吃过"
+  }
+ ],
+ "1113275362516539745": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhNyTvooBYy",
+   "date": "2026-12-21",
+   "text": "下港吔羊肉專賣店。羊肉串非常非常小份，就一口的量，别点羊肉串"
   }
  ],
  "11202105771563939112": [
@@ -1122,11 +1146,6 @@ window.LALA_FEED_POSTS = {
  ],
  "16576836939083144918": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgTtFrGAZb5",
-   "date": "2026-11-29",
-   "text": "采纳"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
    "date": "2026-11-29",
    "text": "笑死，我看别人点的模仿的，肉羹的还不错"
@@ -1442,33 +1461,6 @@ window.LALA_FEED_POSTS = {
    "text": "印度美味餐廳 SWADISHT INDIAN RESTAURANT\n听说这家好吃，我还没去吃过"
   }
  ],
- "2048292353041558643": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgM7VwrIMII",
-   "date": "2026-11-26",
-   "text": "蛋糕甜品可能是…亚尼克？\n我之前买了一个外观微瑕的9折\n还满好吃的\n咖啡的话推SIMPLE KAFFA興波咖啡 新光三越Diamond Towers的一个茶拿铁（忘记具体名字了，融合的非常完美好喝）\nVWI by CHADWANG手冲有很多可选，可以先闻味道之类的，店员介绍很细心\n两家店离得很近，如果不怕摄入过多咖啡因可以一起喝～\n（不过咖啡口味见仁见智，我觉得这两家还不错啦，乳糖不耐受别喝拿铁，虽然隔壁厕所很豪华）"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgM7kRpoFY4",
-   "date": "2026-11-26",
-   "text": "哦哦哦对，亚尼克！我怎么又记错人家名字"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgM7pwpoEKc",
-   "date": "2026-11-26",
-   "text": "我也觉得，而且那个蛋糕卷就是草莓摔倒了，就9折欸，好舒服吧"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgM7rqDIDW8",
-   "date": "2026-11-26",
-   "text": "笑死对对对，我又记错名字"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgM8QnwICvf",
-   "date": "2026-11-26",
-   "text": "可以去店里买那个小小的也好吃，大的太大了我觉得"
-  }
- ],
  "207776848065512137": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfruWFIAZb_",
@@ -1562,18 +1554,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgpkJP_oI4f",
    "date": "2026-12-07",
    "text": "喝了"
-  }
- ],
- "2923467209427404550": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
-   "date": "2026-12-07",
-   "text": "https://www.threads.com/share/BAU8dAojuR\n这些先喝，去西门吃师园吧"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhBGquBEp59",
-   "date": "2026-12-16",
-   "text": "那边我只喜欢师园盐酥鸡"
   }
  ],
  "3139272573148765455": [
@@ -1701,13 +1681,6 @@ window.LALA_FEED_POSTS = {
    "text": "查记"
   }
  ],
- "3817323599474295370": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dfw6jF2oFXe",
-   "date": "2026-11-15",
-   "text": "今天晚上在板桥车站吃的这个豆花还不错\n花生是那种花生糖酥和豆花好配哦"
-  }
- ],
  "3841166530183741982": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgHy9qXIMpt",
@@ -1811,6 +1784,33 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Df6DlJ-AcWZ",
    "date": "2026-11-19",
    "text": "✅麦当劳"
+  }
+ ],
+ "543649727284269585": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgM7VwrIMII",
+   "date": "2026-11-26",
+   "text": "蛋糕甜品可能是…亚尼克？\n我之前买了一个外观微瑕的9折\n还满好吃的\n咖啡的话推SIMPLE KAFFA興波咖啡 新光三越Diamond Towers的一个茶拿铁（忘记具体名字了，融合的非常完美好喝）\nVWI by CHADWANG手冲有很多可选，可以先闻味道之类的，店员介绍很细心\n两家店离得很近，如果不怕摄入过多咖啡因可以一起喝～\n（不过咖啡口味见仁见智，我觉得这两家还不错啦，乳糖不耐受别喝拿铁，虽然隔壁厕所很豪华）"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgM7kRpoFY4",
+   "date": "2026-11-26",
+   "text": "哦哦哦对，亚尼克！我怎么又记错人家名字"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgM7pwpoEKc",
+   "date": "2026-11-26",
+   "text": "我也觉得，而且那个蛋糕卷就是草莓摔倒了，就9折欸，好舒服吧"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgM7rqDIDW8",
+   "date": "2026-11-26",
+   "text": "笑死对对对，我又记错名字"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgM8QnwICvf",
+   "date": "2026-11-26",
+   "text": "可以去店里买那个小小的也好吃，大的太大了我觉得"
   }
  ],
  "5811498370699764926": [
@@ -2144,11 +2144,30 @@ window.LALA_FEED_POSTS = {
    "text": "yes！好吃的呀"
   }
  ],
+ "808481463540316867": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhIZrZJIH7p",
+   "date": "2026-12-19",
+   "text": "如果有吃猪耳朵、稍肥的肉的才能，一定要尝试一下。应该是先卤后炒，油脂都被炒出来了，非常非常香…牛肉面我觉得普普，可能见仁见智，我还是喜欢竣师傅哈哈哈，不过牛肉是好吃的"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhIasiQIC4V",
+   "date": "2026-12-19",
+   "text": "只好再去吃一次了"
+  }
+ ],
  "8124970305722752803": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DeyPUYxIDiw",
    "date": "2026-10-22",
    "text": "完全burger day吧！\n今天1200下课1510上课就走远一点吃\n而且这家汉堡面包是美味的菠萝包，很大一个"
+  }
+ ],
+ "8192632189460164793": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhKg5T4ICGm",
+   "date": "2026-12-20",
+   "text": "加分怎么预约呀"
   }
  ],
  "8239175376240301640": [
@@ -2248,6 +2267,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgQSARuEy21",
    "date": "2026-11-27",
    "text": "笑死，我就去的那家店！\n但是第一次喝想着喝一个经典的"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs",
+   "date": "2026-12-21",
+   "text": "更新：\n青山 — 菊花/春青菊花/菊花冬露\n乌弄 — 蔗是冬露\n天仁 — 醇蜜四季乌龙\n（均为最低甜度，不加配料）\n大苑子 — 莓好时光（半糖）\n小七/全家 — 每朝健康红茶、午后红茶、韩国玉米须茶、茅根涼茶\n以及没有具体店家的苹果牛奶、木瓜牛奶"
   }
  ],
  "9239286543964647648": [
