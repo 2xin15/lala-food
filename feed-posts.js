@@ -346,6 +346,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhQYGiyIKRC",
    "date": "2026-12-22",
    "text": "可以在隔壁买一杯坪林手带去喝，萬壽綠超级好喝，百香果香气感觉在嘴巴里爆开…"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhSvfQUkZdc",
+   "date": "2026-12-23",
+   "text": "碰麵麵食館（吳興店）\n查記麵館\n泰緬姐妹小館（吳興店）\n坪林手"
   }
  ],
  "1174056091795400445": [
@@ -1036,6 +1041,23 @@ window.LALA_FEED_POSTS = {
    "text": "我目前觉得最好吃的1️⃣台北天使鸡排2️⃣台中昌平炸鸡王无骨腿排3️⃣派克鸡排4️⃣士林夜市炭烤鸡排"
   }
  ],
+ "1576912342202350789": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhQXo-rIBM8",
+   "date": "2026-12-22",
+   "text": "这个打抛猪吃得我整个世界都明亮了\n突然特别想去泰国旅居天天吃泰国菜\n老板也特别好送了我一碗饭…"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhQYPywIFiU",
+   "date": "2026-12-22",
+   "text": "吴兴的泰缅姐妹，但是茄子有点油，别人的炒四季豆看着超级好吃，可以点这个"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhSvfQUkZdc",
+   "date": "2026-12-23",
+   "text": "碰麵麵食館（吳興店）\n查記麵館\n泰緬姐妹小館（吳興店）\n坪林手"
+  }
+ ],
  "15782186115877220432": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgsgYcXkylN",
@@ -1232,6 +1254,13 @@ window.LALA_FEED_POSTS = {
    "text": "小川"
   }
  ],
+ "17252319065860124806": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhSvfQUkZdc",
+   "date": "2026-12-23",
+   "text": "碰麵麵食館（吳興店）\n查記麵館\n泰緬姐妹小館（吳興店）\n坪林手"
+  }
+ ],
  "17328940969545409368": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dd6guqqAcZs",
@@ -1410,6 +1439,13 @@ window.LALA_FEED_POSTS = {
    "text": "今天桃园一日往返拍作业\n晚上在夜市简简单单吃一点\n感谢 @staf0951 的推荐，一键轻松逛吃了～"
   }
  ],
+ "1976702762319013495": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG",
+   "date": "2026-12-23",
+   "text": "18冠军，药膳味汤底，我不太爱"
+  }
+ ],
  "1996105823642840062": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfrqJsYgdqR",
@@ -1522,6 +1558,18 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgpkJP_oI4f",
    "date": "2026-12-07",
    "text": "喝了"
+  }
+ ],
+ "2923467209427404550": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
+   "date": "2026-12-07",
+   "text": "https://www.threads.com/share/BAU8dAojuR\n这些先喝，去西门吃师园吧"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhBGquBEp59",
+   "date": "2026-12-16",
+   "text": "那边我只喜欢师园盐酥鸡"
   }
  ],
  "3139272573148765455": [
@@ -1652,6 +1700,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgxMvwcIBf_",
    "date": "2026-12-10",
    "text": "查记"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhSvfQUkZdc",
+   "date": "2026-12-23",
+   "text": "碰麵麵食館（吳興店）\n查記麵館\n泰緬姐妹小館（吳興店）\n坪林手"
   }
  ],
  "3841166530183741982": [
@@ -1659,6 +1712,18 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgHy9qXIMpt",
    "date": "2026-11-24",
    "text": "笑死，这家也在收藏"
+  }
+ ],
+ "3896226789297424585": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhSvTZbkek_",
+   "date": "2026-12-23",
+   "text": "1️⃣这个炸蛋葱油饼是我吃过最美味的（很早之前吃过，一直觉得），还有加九层塔\n2️⃣艋舺鸡排原来是这个味道。肉很厚（但是没腌制过，没什么味道），汁水特别多，有薄薄的脆皮，还可以选海苔味！\n3️⃣不多说了\n4️⃣淡淡的药膳味，番茄是生生的，萝卜和肉炖的超级软烂，是好吃的，但是不是我的口味\n5️⃣桂花乌龙好喝的，柳橙冰茶也不错，但是我还是觉得萬壽綠好喝\n6️⃣甘蔗妈妈的甘蔗鲜奶，超级好喝，遇到必喝\n7️⃣8️⃣地瓜球好吃\n9️⃣ 樂家康超市 台北信義店，旁边有卖很全的杯套，比西门卖的平均便宜50！观光客必去"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhSvkhTkRr_",
+   "date": "2026-12-23",
+   "text": "艋舺"
   }
  ],
  "4067760288382155312": [
@@ -2032,6 +2097,13 @@ window.LALA_FEED_POSTS = {
    "text": "真爱了"
   }
  ],
+ "7684559356578278958": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhSuEpHERB0",
+   "date": "2026-12-23",
+   "text": "通化夜市和吳興街是我在台北最爱的两个地方"
+  }
+ ],
  "7747765916332952201": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfU1UCMgQTn",
@@ -2138,9 +2210,9 @@ window.LALA_FEED_POSTS = {
  ],
  "8192632189460164793": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DhKg5T4ICGm",
+   "url": "https://www.threads.com/@zeke_6973/post/DhLdpsPkpqw",
    "date": "2026-12-20",
-   "text": "加分怎么预约呀"
+   "text": "加分"
   }
  ],
  "8239175376240301640": [
