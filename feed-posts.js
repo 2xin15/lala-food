@@ -1216,6 +1216,38 @@ window.LALA_FEED_POSTS = {
    "text": "超好吃，每家都是会回访的水准🤣"
   }
  ],
+ "16924871813805623339": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
+   "date": "2026-09-16",
+   "text": "嚴肅記下"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
+   "date": "2026-09-16",
+   "text": "碼住"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
+   "date": "2026-09-18",
+   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
+   "date": "2026-10-01",
+   "text": "已排已吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
+   "date": "2026-11-26",
+   "text": "这个不行，本来就超排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
+   "date": "2026-12-18",
+   "text": "不错，花枝丸也蛮好吃的，但是太排了"
+  }
+ ],
  "16990795618530835403": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfyjijbIIgo",
@@ -2064,11 +2096,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXkUPpoH8r",
    "date": "2026-11-30",
    "text": "笑死，我都没看见小编来了，我真的只是刚好去吃了"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhGDsURkZFB",
-   "date": "2026-12-18",
-   "text": "吃过了，今天去吃鸡排准备吃店小二"
   }
  ],
  "7461393670493520752": [
