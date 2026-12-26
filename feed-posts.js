@@ -739,11 +739,6 @@ window.LALA_FEED_POSTS = {
  ],
  "14431212973797834017": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgluvulIE8K",
-   "date": "2026-12-06",
-   "text": "感谢，笔记了"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4",
    "date": "2026-12-06",
    "text": "鹅妈妈今天不是没开门吗"
@@ -1087,6 +1082,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgSn2MYE3ac",
    "date": "2026-11-28",
    "text": "那边我去过三次\n暖男炸鸡不错吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhN8YcjIO2g",
+   "date": "2026-12-21",
+   "text": "放心，吃过了"
   }
  ],
  "16101235942716290545": [
@@ -1097,11 +1097,6 @@ window.LALA_FEED_POSTS = {
   }
  ],
  "16120519526898833584": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgluzIZoLns",
-   "date": "2026-12-06",
-   "text": "感谢，笔记了！"
-  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgsBHVgIJVz",
    "date": "2026-12-08",
