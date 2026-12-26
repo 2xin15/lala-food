@@ -739,6 +739,11 @@ window.LALA_FEED_POSTS = {
  ],
  "14431212973797834017": [
   {
+   "url": "https://www.threads.com/@zeke_6973/post/DgluvulIE8K",
+   "date": "2026-12-06",
+   "text": "感谢，笔记了"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4",
    "date": "2026-12-06",
    "text": "鹅妈妈今天不是没开门吗"
@@ -1092,6 +1097,11 @@ window.LALA_FEED_POSTS = {
   }
  ],
  "16120519526898833584": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgluzIZoLns",
+   "date": "2026-12-06",
+   "text": "感谢，笔记了！"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgsBHVgIJVz",
    "date": "2026-12-08",
@@ -1523,18 +1533,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfkFFjmAfRg",
    "date": "2026-11-10",
    "text": "笑死，你们家已吃"
-  }
- ],
- "2204171077572639018": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DfMbtCUoJ_N",
-   "date": "2026-11-01",
-   "text": "完全是我想象中美味咖喱的味道！\n不是那种辛香料味很重，浓稠感的咖喱\n我选的鸡肉+猪肉+欧姆蛋+起司的超级豪华版本\n个人推荐一定要加蛋，完全点睛之笔🍛"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgfWRDkIDA7",
-   "date": "2026-12-03",
-   "text": "哈哈哈那边连锁店比较多，大安有一个我非常爱的，curry in Tokyo咖喱饭"
   }
  ],
  "2439518397661521961": [
@@ -2236,6 +2234,11 @@ window.LALA_FEED_POSTS = {
   }
  ],
  "8192632189460164793": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhKg5T4ICGm",
+   "date": "2026-12-20",
+   "text": "加分怎么预约呀"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DhLdpsPkpqw",
    "date": "2026-12-20",
