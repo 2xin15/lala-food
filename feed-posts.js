@@ -503,6 +503,13 @@ window.LALA_FEED_POSTS = {
    "text": "吃过哈哈哈"
   }
  ],
+ "12744147180190464808": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhdGWLoIDUz",
+   "date": "2026-12-27",
+   "text": "最美味的就是1️⃣了，吃得我整個人都美了！但是每家火雞肉飯味道都不太一樣，可以來嘉義火雞路跑一下～～\n第二就是四味果汁和涼麵也不錯吃呀"
+  }
+ ],
  "12745323496759954582": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfhJ26_IJz_",
@@ -1221,38 +1228,6 @@ window.LALA_FEED_POSTS = {
    "text": "超好吃，每家都是会回访的水准🤣"
   }
  ],
- "16924871813805623339": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
-   "date": "2026-09-16",
-   "text": "嚴肅記下"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
-   "date": "2026-09-16",
-   "text": "碼住"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
-   "date": "2026-09-18",
-   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
-   "date": "2026-10-01",
-   "text": "已排已吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
-   "date": "2026-11-26",
-   "text": "这个不行，本来就超排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
-   "date": "2026-12-18",
-   "text": "不错，花枝丸也蛮好吃的，但是太排了"
-  }
- ],
  "16990795618530835403": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfyjijbIIgo",
@@ -1840,6 +1815,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgKOSwroGc9",
    "date": "2026-11-25",
    "text": "这个虽然没有人推\n但是一看排超长肯定要吃啊\n果然超好吃（一定要配蒜！）"
+  }
+ ],
+ "5085368528289718255": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhdIaYLoFKu",
+   "date": "2026-12-27",
+   "text": "1️⃣最好吃，但是得早点去"
   }
  ],
  "5339724831393697935": [
