@@ -115,6 +115,13 @@ window.LALA_FEED_POSTS = {
    "text": "更新：\n青山 — 菊花/春青菊花/菊花冬露\n乌弄 — 蔗是冬露\n天仁 — 醇蜜四季乌龙\n（均为最低甜度，不加配料）\n大苑子 — 莓好时光（半糖）\n小七/全家 — 每朝健康红茶、午后红茶、韩国玉米须茶、茅根涼茶\n以及没有具体店家的苹果牛奶、木瓜牛奶"
   }
  ],
+ "10680760129881883605": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhdJko4oP1y",
+   "date": "2026-12-27",
+   "text": "好贴心，笔记"
+  }
+ ],
  "10718240524628687205": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfkNnkEgWDg",
@@ -517,6 +524,13 @@ window.LALA_FEED_POSTS = {
    "text": "旗津附近一家还蛮不错吃的锅烧意面\n点了一个咖喱牛奶的，汤底很浓郁\n意面是那种微微炸过的口感，我第一次吃到！\n美中不足就是饭点可能需要等候…"
   }
  ],
+ "12913962327631982128": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjUKQkXZh",
+   "date": "2026-12-18",
+   "text": "好早关门呀这间，我刚刚下课哈哈哈"
+  }
+ ],
  "12923090827669382434": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgSMIlhk6Ka",
@@ -770,6 +784,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/De0-kNGoCHN",
    "date": "2026-10-23",
    "text": "好想去，昨天吃太饱了没去"
+  }
+ ],
+ "14531624740468646438": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dhfr77boOVW",
+   "date": "2026-12-28",
+   "text": "吃阿財牛肉湯就好，其他的都可以在除了台南的地方吃到差不多的味道，但是阿財是真的很獨家"
   }
  ],
  "14602401179918739271": [
@@ -1228,6 +1249,38 @@ window.LALA_FEED_POSTS = {
    "text": "超好吃，每家都是会回访的水准🤣"
   }
  ],
+ "16924871813805623339": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
+   "date": "2026-09-16",
+   "text": "嚴肅記下"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
+   "date": "2026-09-16",
+   "text": "碼住"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
+   "date": "2026-09-18",
+   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
+   "date": "2026-10-01",
+   "text": "已排已吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
+   "date": "2026-11-26",
+   "text": "这个不行，本来就超排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
+   "date": "2026-12-18",
+   "text": "不错，花枝丸也蛮好吃的，但是太排了"
+  }
+ ],
  "16990795618530835403": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfyjijbIIgo",
@@ -1245,6 +1298,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfrxzNhAclw",
    "date": "2026-11-13",
    "text": "都吃过了哈哈哈"
+  }
+ ],
+ "17111533617857531233": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhbxWwUD8mT",
+   "date": "2026-12-27",
+   "text": "看来我一定要喝朵朵"
   }
  ],
  "17177491256556889740": [
@@ -1560,6 +1620,18 @@ window.LALA_FEED_POSTS = {
    "text": "喝了"
   }
  ],
+ "287846743374522015": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhelyyxIIwc",
+   "date": "2026-12-28",
+   "text": "笔记"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhfmRjIIPoU",
+   "date": "2026-12-28",
+   "text": "感觉每次和别人一起出行都不如solo吃得多"
+  }
+ ],
  "2923467209427404550": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
@@ -1626,11 +1698,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhDvJvpkgSM",
    "date": "2026-12-17",
    "text": "我目前觉得最好吃的1️⃣台北天使鸡排2️⃣台中昌平炸鸡王无骨腿排3️⃣派克鸡排4️⃣士林夜市炭烤鸡排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjvuNEdH8",
-   "date": "2026-12-18",
-   "text": "我只吃过那间，笑死"
   }
  ],
  "3420131550126576899": [
