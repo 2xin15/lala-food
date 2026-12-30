@@ -115,13 +115,6 @@ window.LALA_FEED_POSTS = {
    "text": "更新：\n青山 — 菊花/春青菊花/菊花冬露\n乌弄 — 蔗是冬露\n天仁 — 醇蜜四季乌龙\n（均为最低甜度，不加配料）\n大苑子 — 莓好时光（半糖）\n小七/全家 — 每朝健康红茶、午后红茶、韩国玉米须茶、茅根涼茶\n以及没有具体店家的苹果牛奶、木瓜牛奶"
   }
  ],
- "10680760129881883605": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhdJko4oP1y",
-   "date": "2026-12-27",
-   "text": "好贴心，笔记"
-  }
- ],
  "10718240524628687205": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfkNnkEgWDg",
@@ -147,6 +140,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg-aWpLoJh9",
    "date": "2026-12-15",
    "text": "去吃鬍鬚忠就好了，两家一个类型的"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhiGiZhE_mX",
+   "date": "2026-12-29",
+   "text": "✅"
   }
  ],
  "10966147063888458068": [
@@ -474,11 +472,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgKh8LMIK0T",
    "date": "2026-11-25",
    "text": "我刚刚去吃句弱屋，笑死\n没想到它那么大一份！"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhDvvPWktsy",
-   "date": "2026-12-17",
-   "text": "这个确实还不错"
   }
  ],
  "12636747565643100852": [
@@ -522,13 +515,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfhJ26_IJz_",
    "date": "2026-11-09",
    "text": "旗津附近一家还蛮不错吃的锅烧意面\n点了一个咖喱牛奶的，汤底很浓郁\n意面是那种微微炸过的口感，我第一次吃到！\n美中不足就是饭点可能需要等候…"
-  }
- ],
- "12913962327631982128": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjUKQkXZh",
-   "date": "2026-12-18",
-   "text": "好早关门呀这间，我刚刚下课哈哈哈"
   }
  ],
  "12923090827669382434": [
@@ -725,6 +711,13 @@ window.LALA_FEED_POSTS = {
    "text": "漂亮 北投早餐你問我 我跟你講 你比問一百個北投人都準 北投早餐來 我先給你來齁 北投早餐 中式先給你來一套 阿輝伯蘿蔔絲餅 A先給你來一套 早上六點就開始排隊了 這個狗幹好吃 記得加蛋加辣先來一份 然後這個你 如果你早上買了這個會餓的話 再去旁邊市場高記 自己路線找一下啦 北投高記茶莊 路線自己找一下 然後這個 你以為結束了 還沒有 還有這招 傳統豆花堂 中式的 這家也穩到不行 這個你再不喜歡 沒關係 再往豆花堂上面走 早安勇士 不用多說包C的 炸雞沙拉直接點起來 再不行 再往上走 都是同一條路 哈柔早餐 卡拉雞腿堡加蛋加辣 過癮 嘎嘣脆 還要是不是 還要是不是 還要去甲S啦 羚羊那麼多tmd 先吃一吃再來講"
   }
  ],
+ "13629882859533300503": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhelyCJoLhy",
+   "date": "2026-12-28",
+   "text": "笔记，我有印象这家"
+  }
+ ],
  "13653319413102283604": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgunUlSkQSV",
@@ -894,6 +887,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXOm3loAOf",
    "date": "2026-11-30",
    "text": "大推一家心头爱美式餐厅！！\n麥當勞-台北車站餐廳"
+  }
+ ],
+ "1507294016269729219": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhiHMgFkUwP",
+   "date": "2026-12-29",
+   "text": "好吃好吃"
   }
  ],
  "15158568327440664308": [
@@ -1228,6 +1228,11 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg-OhUToHOW",
    "date": "2026-12-15",
    "text": "会不会真的吃太少了，建议多吃一顿清珍鴨肉焿和鬍鬚忠牛肉湯"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhiGiZhE_mX",
+   "date": "2026-12-29",
+   "text": "✅"
   }
  ],
  "16850946718890327668": [
@@ -1247,38 +1252,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfkNnkEgWDg",
    "date": "2026-11-10",
    "text": "超好吃，每家都是会回访的水准🤣"
-  }
- ],
- "16924871813805623339": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
-   "date": "2026-09-16",
-   "text": "嚴肅記下"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
-   "date": "2026-09-16",
-   "text": "碼住"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
-   "date": "2026-09-18",
-   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
-   "date": "2026-10-01",
-   "text": "已排已吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
-   "date": "2026-11-26",
-   "text": "这个不行，本来就超排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
-   "date": "2026-12-18",
-   "text": "不错，花枝丸也蛮好吃的，但是太排了"
   }
  ],
  "16990795618530835403": [
@@ -1625,11 +1598,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhelyyxIIwc",
    "date": "2026-12-28",
    "text": "笔记"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhfmRjIIPoU",
-   "date": "2026-12-28",
-   "text": "感觉每次和别人一起出行都不如solo吃得多"
   }
  ],
  "2923467209427404550": [
@@ -1690,14 +1658,14 @@ window.LALA_FEED_POSTS = {
    "text": "1️⃣古猗園灌湯包\n皮蛋面超級好吃，必點。\n豬肉原味的湯包好吃，必點。\n我吃了另外一家湯包覺得這家好吃多了（個人口味），價格也便宜一點點。\n2️⃣天津苟不理湯包\n點湯包+豆漿隨便一個就行\n其他的品類和其他早餐店大差不差\n3️⃣陳明統爌肉飯\n好吃好吃不解釋，可以兩個人吃一份多加一塊肉的嘗嘗。是那種肉汁很多但是不粘嘴不咸的口味！\n4️⃣昌平炸雞王 昌平路總店\n比胖老爹還好吃，有機會可以吃看看\n5️⃣好小子擔仔麵\n豬肝好吃，其他的熱炒好像也不錯，可以試試\n6️⃣阿斗伯冷凍芋\n好喝的不行，真的要去一下\n7️⃣黃記鵝肉\n好吃的不行，和上一家一起去\n8️⃣手工臭豆腐\n這個在一中街，旁邊還有一個豐仁冰。但是我個人感覺一中街沒有很多很多好吃的，如果恰好去了，可以這兩家一起吃。"
   },
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DhDv3f2Eof6",
-   "date": "2026-12-17",
-   "text": "超级超级好吃"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DhDvJvpkgSM",
    "date": "2026-12-17",
    "text": "我目前觉得最好吃的1️⃣台北天使鸡排2️⃣台中昌平炸鸡王无骨腿排3️⃣派克鸡排4️⃣士林夜市炭烤鸡排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjvuNEdH8",
+   "date": "2026-12-18",
+   "text": "我只吃过那间，笑死"
   }
  ],
  "3420131550126576899": [
@@ -1805,6 +1773,13 @@ window.LALA_FEED_POSTS = {
    "text": "目前最满意的答案，我想吃这个呀"
   }
  ],
+ "4072406428810489815": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhfrsdzoHP2",
+   "date": "2026-12-28",
+   "text": "好远好远，笑死\n叫阿凤\n但是我一点海鲜都不吃只能看着，我也不知道好不好吃"
+  }
+ ],
  "4112294319200574818": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfXjCSrE-JV",
@@ -1882,13 +1857,6 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgKOSwroGc9",
    "date": "2026-11-25",
    "text": "这个虽然没有人推\n但是一看排超长肯定要吃啊\n果然超好吃（一定要配蒜！）"
-  }
- ],
- "5085368528289718255": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhdIaYLoFKu",
-   "date": "2026-12-27",
-   "text": "1️⃣最好吃，但是得早点去"
   }
  ],
  "5339724831393697935": [
@@ -2417,6 +2385,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DdbimXtgaZ0",
    "date": "2026-09-18",
    "text": "来新光三越选香水经过一条bar street，看见bar怎么能忍住不喝！🥹\n让店员推荐了一款甜度高、低酒精的调酒，意外好喝欸！！（我在台北喝到的第一杯我品得来的酒，名字叫tea1"
+  }
+ ],
+ "9489112925034402420": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhdIH76oDH8",
+   "date": "2026-12-27",
+   "text": "✅"
   }
  ],
  "9511623134232537728": [
