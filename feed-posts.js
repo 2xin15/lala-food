@@ -889,13 +889,6 @@ window.LALA_FEED_POSTS = {
    "text": "大推一家心头爱美式餐厅！！\n麥當勞-台北車站餐廳"
   }
  ],
- "1507294016269729219": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhiHMgFkUwP",
-   "date": "2026-12-29",
-   "text": "好吃好吃"
-  }
- ],
  "15158568327440664308": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DeHOZpqD60w",
@@ -1304,6 +1297,13 @@ window.LALA_FEED_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhSvfQUkZdc",
    "date": "2026-12-23",
    "text": "碰麵麵食館（吳興店）\n查記麵館\n泰緬姐妹小館（吳興店）\n坪林手"
+  }
+ ],
+ "17253077583729000409": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhiJvG-E_vK",
+   "date": "2026-12-29",
+   "text": "我也觉得，我觉得好好吃啊"
   }
  ],
  "17328940969545409368": [
