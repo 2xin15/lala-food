@@ -1314,13 +1314,6 @@ window.LALA_FEED_POSTS = {
    "text": "碰麵麵食館（吳興店）\n查記麵館\n泰緬姐妹小館（吳興店）\n坪林手"
   }
  ],
- "17253077583729000409": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhiJvG-E_vK",
-   "date": "2026-12-29",
-   "text": "我也觉得，我觉得好好吃啊"
-  }
- ],
  "17328940969545409368": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dd6guqqAcZs",
